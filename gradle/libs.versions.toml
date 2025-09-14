@@ -1,0 +1,19 @@
+[versions]
+com-h2database-h2 = "2.3.232"
+org-jspecify-jspecify = "1.0.0"
+org-projectlombok-lombok = "1.18.38"
+org-springframework-boot-spring-boot-starter = "3.5.5"
+org-springframework-boot-spring-boot-starter-data-jpa = "3.5.5"
+org-springframework-boot-spring-boot-starter-test = "3.5.5"
+org-springframework-boot-spring-boot-starter-web = "3.5.5"
+org-junit-platform-junit-platform-launcher = "1.13.4"
+
+[libraries]
+com-h2database-h2 = { module = "com.h2database:h2", version.ref = "com-h2database-h2" }
+org-jspecify-jspecify = { module = "org.jspecify:jspecify", version.ref = "org-jspecify-jspecify" }
+org-projectlombok-lombok = { module = "org.projectlombok:lombok", version.ref = "org-projectlombok-lombok" }
+org-springframework-boot-spring-boot-starter = { module = "org.springframework.boot:spring-boot-starter", version.ref = "org-springframework-boot-spring-boot-starter" }
+org-springframework-boot-spring-boot-starter-data-jpa = { module = "org.springframework.boot:spring-boot-starter-data-jpa", version.ref = "org-springframework-boot-spring-boot-starter-data-jpa" }
+org-springframework-boot-spring-boot-starter-test = { module = "org.springframework.boot:spring-boot-starter-test", version.ref = "org-springframework-boot-spring-boot-starter-test" }
+org-springframework-boot-spring-boot-starter-web = { module = "org.springframework.boot:spring-boot-starter-web", version.ref = "org-springframework-boot-spring-boot-starter-web" }
+org-junit-platform-junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher", version.ref = "org-junit-platform-junit-platform-launcher"}
