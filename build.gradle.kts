@@ -1,7 +1,9 @@
-plugins {
-    `java-library`
-    `maven-publish`
+import net.ltgt.gradle.errorprone.errorprone
 
+plugins {
+    id("java-library")
+    id("maven-publish")
+    id("net.ltgt.errorprone") version "4.3.0"
 }
 
 repositories {
@@ -24,6 +26,8 @@ dependencies {
     implementation(libs.org.projectlombok.lombok)
     testImplementation(libs.org.springframework.boot.spring.boot.starter.test)
     testRuntimeOnly(libs.org.junit.platform.junit.platform.launcher)
+    errorprone("com.google.errorprone:error_prone_core:2.41.0")
+    errorprone("com.uber.nullaway:nullaway:0.12.9")
 }
 
 group = "org.example"
@@ -47,4 +51,12 @@ tasks.withType<Javadoc>() {
 
 tasks.named<Test>("test") {
     useJUnitPlatform()
+}
+
+tasks.withType<JavaCompile>().configureEach {
+    options.errorprone {
+        disableAllChecks = true
+        option("NullAway:OnlyNullMarked", true)
+        error("NullAway")
+    }
 }

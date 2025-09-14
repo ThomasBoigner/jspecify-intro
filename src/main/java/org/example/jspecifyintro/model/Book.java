@@ -34,6 +34,7 @@ public class Book {
     }
 
     public Book() {
+        id = 1L;
         title = "";
         author = "";
     }
